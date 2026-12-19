@@ -12,7 +12,7 @@ const playfair = Playfair_Display({
 })
 
 const description =
-  'Ashu Digital Services (ADS) is a high-performance creative studio and software agency. We combine modern web engineering, clean design systems, and rapid automation to scale digital products.'
+  'Ashu Digital Services (ADS) is a high-performance creative studio and software agency in New Delhi. We combine modern web engineering, clean design systems, and rapid automation to scale digital products.'
 
 const siteUrl = 'https://ads-official.vercel.app'
 
@@ -23,17 +23,15 @@ export const metadata: Metadata = {
       : siteUrl
   ),
   title: {
-    default: '  Connecting Ideas to Execution.',
-    template: '%s — ADS',
+    default: 'Ashu Digital Services (ADS) | Web Development, UI/UX & Branding',
+    template: '%s — Ashu Digital Services',
   },
   description,
   keywords: [
-    'ADS',
-    'ADS',
-    'ADS',
-    'ADS',
-    'ADS New Delhi',
-    'digital agency',
+    'Ashu Digital Services',
+    'ADS Digital Agency',
+    'Ashu Digital Services New Delhi',
+    'digital agency Dwarka',
     'web development agency New Delhi',
     'full stack development',
     'UI UX design',
@@ -41,15 +39,15 @@ export const metadata: Metadata = {
     'branding studio',
     'Next.js agency',
   ],
-  applicationName: 'ADS',
+  applicationName: 'Ashu Digital Services',
   authors: [{ name: 'Ashu Jha', url: siteUrl }],
   creator: 'Ashu Jha',
-  publisher: 'ADS',
+  publisher: 'Ashu Digital Services',
   alternates: { canonical: '/' },
   openGraph: {
     type: 'website',
-    siteName: 'ADS',
-    title: 'ADS | Connecting Ideas to Execution',
+    siteName: 'Ashu Digital Services',
+    title: 'Ashu Digital Services | Connecting Ideas to Execution',
     description,
     url: '/',
     locale: 'en_IN',
@@ -58,13 +56,13 @@ export const metadata: Metadata = {
         url: '/og.png',
         width: 1200,
         height: 630,
-        alt: 'ADS — Connecting Ideas to Execution',
+        alt: 'Ashu Digital Services — Connecting Ideas to Execution',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ADS| Connecting Ideas to Execution',
+    title: 'Ashu Digital Services | Connecting Ideas to Execution',
     description,
     images: ['/og.png'],
   },
@@ -99,22 +97,21 @@ export const viewport: Viewport = {
   initialScale: 1,
 }
 
-// Google ko batata hai ki is domain ka official site name "Ashu Digital Services" hai (Vercel nahi)
 const websiteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
-  name: 'ADS',
-  alternateName: ['ADS', 'Ashu Digital Services (ADS)', 'Ashu Digital Studio'],
+  name: 'Ashu Digital Services',
+  alternateName: ['ADS', 'Ashu Digital Services (ADS)'],
   url: siteUrl,
 }
 
 const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
-  name: 'ADS',
-  alternateName: ['ADS', 'Ashu Digital Studio'],
+  name: 'Ashu Digital Services',
+  alternateName: ['ADS'],
   url: siteUrl,
-  logo: `${siteUrl}/ashu.png`,
+  logo: `${siteUrl}/ashu1.png`,
   founder: {
     '@type': 'Person',
     name: 'Ashu Jha',
@@ -125,8 +122,7 @@ const organizationSchema = {
     addressRegion: 'Delhi',
     addressCountry: 'IN',
   },
-  description:
-    'High-performance creative studio and software agency specializing in modern web engineering, 3D design systems, and AI automation.',
+  description,
 }
 
 export default function RootLayout({
